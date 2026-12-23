@@ -1,0 +1,38 @@
+{% assign p = include.project %}
+<div class="pf-card pf-dark">
+  {% if p.card_video %}
+    <video
+      class="pf-card-media"
+      data-loop
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      poster="{{ p.card_image | relative_url }}"
+      aria-label="{{ p.media_alt }}"
+    >
+      <source src="{{ p.card_video | relative_url }}" type="video/mp4">
+    </video>
+  {% else %}
+    <img
+      class="pf-card-media{% if p.card_fit == 'contain' %} pf-contain{% endif %}"
+      src="{{ p.card_image | relative_url }}"
+      alt="{{ p.media_alt }}"
+      loading="lazy"
+    >
+  {% endif %}
+  <div class="pf-card-body">
+    <h3>
+      <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+    </h3>
+    <p>{{ p.description }}</p>
+    <p class="pf-card-result">{{ p.card_result }}</p>
+    <div class="pf-card-tools">
+      {% for tool in p.tools limit: 5 -%}
+        <span class="pf-pill">{{ tool }}</span>
+      {%- endfor %}
+    </div>
+    <div class="pf-card-more">Read more <i class="fas fa-arrow-right" aria-hidden="true"></i></div>
+  </div>
+</div>

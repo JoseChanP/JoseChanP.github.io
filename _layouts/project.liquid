@@ -1,0 +1,66 @@
+---
+layout: default
+---
+<div class="post pf-project">
+  <header>
+    <p>
+      <a href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> All projects</a>
+    </p>
+    <h1>{{ page.title }}</h1>
+    <p class="pf-lead">{{ page.description }}</p>
+  </header>
+
+  <figure>
+    {% if page.video %}
+      <video controls muted loop playsinline preload="metadata" poster="{{ page.media | relative_url }}" aria-label="{{ page.media_alt }}">
+        <source src="{{ page.video | relative_url }}" type="video/mp4">
+      </video>
+    {% else %}
+      <img src="{{ page.media | relative_url }}" alt="{{ page.media_alt }}" data-zoomable>
+    {% endif %}
+    {% if page.media_caption %}
+      <figcaption>{{ page.media_caption }}</figcaption>
+    {% endif %}
+  </figure>
+
+  <div class="pf-facts pf-dark">
+    <div class="pf-result-number">{{ page.result }}</div>
+    <div class="pf-muted">{{ page.result_label }}</div>
+    <dl>
+      <div>
+        <dt>Dates</dt>
+        <dd>{{ page.dates }}</dd>
+      </div>
+      <div>
+        <dt>Team</dt>
+        <dd>{{ page.team }}</dd>
+      </div>
+      <div>
+        <dt>My role</dt>
+        <dd>{{ page.role }}</dd>
+      </div>
+    </dl>
+    <div>
+      {% for tool in page.tools -%}
+        <span class="pf-pill">{{ tool }}</span>
+      {%- endfor %}
+    </div>
+  </div>
+
+  {% if page.links %}
+    <div>
+      {% for link in page.links %}
+        {% if link.url contains '://' %}{% assign href = link.url %}{% else %}{% assign href = link.url | relative_url %}{% endif %}
+        <a class="pf-btn" href="{{ href }}"><i class="{{ link.icon | default: 'fas fa-link' }}" aria-hidden="true"></i> {{ link.label }}</a>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <article>
+    {{ content }}
+  </article>
+
+  <div class="pf-pager">
+    <a href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> All projects</a>
+  </div>
+</div>

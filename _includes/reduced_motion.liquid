@@ -1,0 +1,16 @@
+<script>
+  // Stop looping clips for visitors who ask for less motion. Clicking a clip pauses or plays it.
+  document.querySelectorAll('video[data-loop]').forEach(function (clip) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      clip.removeAttribute('autoplay');
+      clip.pause();
+    }
+    clip.addEventListener('click', function () {
+      if (clip.paused) {
+        clip.play();
+      } else {
+        clip.pause();
+      }
+    });
+  });
+</script>

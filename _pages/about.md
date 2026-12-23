@@ -2,97 +2,71 @@
 layout: about
 title: home
 permalink: /
-subtitle: # Keep this empty
+description: Jose A. Chan Pineda, M.S. Computer Science (Robotics) student at UC San Diego, looking for full-time robotics and AI roles from spring 2027.
 ---
 
-<div class="hero-section text-center">
-  
-  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" 
-       alt="Jose A. Chan Pineda" 
-       class="hero-image rounded-circle">
+<style>
+  /* The hero has its own name heading. */
+  header.post-header {
+    display: none;
+  }
+</style>
 
-  <h1 class="hero-name">Jose A. Chan Pineda</h1>
-  <h2 class="hero-subtitle">CS & Statistics @ UCSD | ML & Robotics Researcher</h2>
+{% capture has_photo %}{% file_exists assets/img/prof_pic.jpg %}{% endcapture %}
 
-  <p class="hero-intro">
-    I am a double major in Computer Science and Probability & Statistics, passionate about bridging the gap between software and the physical world. My work focuses on <strong>Machine Learning</strong>, <strong>Computer Vision</strong>, and <strong>Embodied AI</strong>—building autonomous systems that can perceive, plan, and act in real-time.
+<div class="pf-hero">
+
+{% if has_photo == 'true' %}
+  <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Jose A. Chan Pineda" class="pf-photo">
+  {% endif %}
+
+  <h1>Jose A. Chan Pineda</h1>
+  <h2>M.S. Computer Science (Robotics) at UC San Diego</h2>
+
+  <p class="pf-intro">
+    I'm a master's student in Computer Science at UC San Diego, focusing on robotics and finishing in March 2027. I build robots that perceive, plan and act. Lately that means teaching a simulated humanoid to throw, helping robots find themselves on a map, and connecting learned controllers to a humanoid.
   </p>
 
-  <div class="container my-5">
-    <div class="row justify-content-center">
-      
-      <div class="col-md-5 mb-3">
-        <a href="{{ '/projects/' | relative_url }}" class="text-decoration-none">
-          <div class="p-4 rounded-3 text-center hero-nav-card">
-            <i class="fas fa-code fa-2x mb-3" style="color: var(--global-theme-color)"></i>
-            <h4 class="m-0">Projects</h4>
-            <p class="small text-muted m-0">View my technical work</p>
-          </div>
-        </a>
-      </div>
+  <p class="pf-open">
+    <strong>I'm looking for full-time robotics and AI roles starting in spring 2027.</strong>
+  </p>
 
-      <div class="col-md-5 mb-3">
-        <a href="{{ '/education/' | relative_url }}" class="text-decoration-none">
-          <div class="p-4 rounded-3 text-center hero-nav-card">
-            <i class="fas fa-graduation-cap fa-2x mb-3" style="color: var(--global-theme-color)"></i>
-            <h4 class="m-0">Education</h4>
-            <p class="small text-muted m-0">Degrees & Certifications</p>
-          </div>
-        </a>
-      </div>
+  <p>
+    <a class="pf-btn pf-btn-main" href="{{ '/assets/pdf/Jose_Chan_Resume.pdf' | relative_url }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Resume (PDF)</a>
+    <a class="pf-btn" href="{{ '/projects/' | relative_url }}">See my projects</a>
+  </p>
 
-    </div>
-  </div>
+  <figure class="pf-video">
+    <video data-loop autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/projects/hero_poster.jpg' | relative_url }}" aria-label="A simulated humanoid robot picks up objects and throws them into boxes">
+      <source src="{{ '/assets/video/projects/hero.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>A simulated Unitree G1 picks up objects and throws them into boxes. Learning from its own throws cut its average miss from 45.2 to 10.5 cm. <a href="{{ '/projects/humanoid-tossingbot/' | relative_url }}">How it works</a></figcaption>
+  </figure>
 
-  <div class="hero-social">
-    <a href="https://github.com/JoseChanP" target="_blank" class="mx-2 text-decoration-none">
-      <i class="fab fa-github fa-2x"></i>
+  <nav class="pf-nav" aria-label="Main sections">
+    <a href="{{ '/projects/' | relative_url }}">
+      <i class="fas fa-robot fa-2x" aria-hidden="true"></i>
+      <h3>Projects</h3>
+      <p>Robots, SLAM, planning and learning</p>
     </a>
-    <a href="https://linkedin.com/in/jose-chan-89909925b" target="_blank" class="mx-2 text-decoration-none">
-      <i class="fab fa-linkedin fa-2x"></i>
+    <a href="{{ '/experience/' | relative_url }}">
+      <i class="fas fa-flask fa-2x" aria-hidden="true"></i>
+      <h3>Experience</h3>
+      <p>Research labs, teams and tutoring</p>
     </a>
-    <a href="mailto:Jcp316anton@gmail.com" class="mx-2 text-decoration-none">
-      <i class="fas fa-envelope fa-2x"></i>
+    <a href="{{ '/education/' | relative_url }}">
+      <i class="fas fa-graduation-cap fa-2x" aria-hidden="true"></i>
+      <h3>Education</h3>
+      <p>Degrees and coursework</p>
     </a>
+  </nav>
+
+  <div class="pf-social">
+    <a href="https://github.com/JoseChanP" aria-label="GitHub"><i class="fab fa-github fa-2x" aria-hidden="true"></i></a>
+    <a href="https://linkedin.com/in/jose-chan-89909925b" aria-label="LinkedIn"><i class="fab fa-linkedin fa-2x" aria-hidden="true"></i></a>
+    <a href="mailto:Jcp316anton@gmail.com" aria-label="Email"><i class="fas fa-envelope fa-2x" aria-hidden="true"></i></a>
   </div>
 
 </div>
 
-<style>
-  .hero-section { padding: 60px 0 40px; }
-  .hero-image {
-    width: 180px; height: 180px; object-fit: cover;
-    border: 5px solid var(--global-bg-color);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-    margin-bottom: 25px;
-  }
-  .hero-name { font-weight: 800; font-size: 3.5rem; margin-bottom: 10px; }
-  .hero-subtitle {
-    font-weight: 400; font-size: 1.5rem;
-    color: var(--global-text-color-light);
-    margin-bottom: 25px;
-  }
-  .hero-intro {
-    max-width: 700px; margin: 0 auto 35px auto;
-    font-size: 1.15rem; line-height: 1.6;
-  }
-  .hero-social a { color: var(--global-text-color-light); transition: color 0.3s ease; }
-  .hero-social a:hover { color: var(--global-theme-color); }
-
-  /* Navigation Card Styles */
-  .hero-nav-card {
-    background-color: var(--global-bg-color); /* Adapts to light/dark mode */
-    border: 1px solid var(--global-divider-color);
-    transition: all 0.2s ease-in-out;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .hero-nav-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-    border-color: var(--global-theme-color);
-  }
-  .hero-nav-card h4 { color: var(--global-text-color); }
-</style>
+{% include reduced_motion.liquid %}
