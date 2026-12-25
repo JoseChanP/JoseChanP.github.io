@@ -72,7 +72,7 @@ ninja.data = [{
               window.location.href = "/projects/rrt-star-trajectory-tracking/";
             },},{id: "projects-transformer-movie-recommender",
           title: 'Transformer Movie Recommender',
-          description: "A SASRec-style transformer that reads the movies someone has rated and predicts the next one.",
+          description: "Built a transformer in PyTorch that predicts the next movie a user will rate, trained on 24.9M MovieLens ratings. It puts the right movie in its top 10 for 28.3% of users, 79% more often than a Markov chain, when ranking against 32,720 movies.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sasrec-recommender/";
             },},{id: "projects-triton-robotics-tracking-and-evaluation",
