@@ -7,7 +7,7 @@ category: main
 card_image: /assets/img/projects/lost_found_poster.jpg
 card_video: /assets/video/projects/lost_found_card.mp4
 card_result: "A physical robot that maps a room, finds the object and drives to it"
-result: Found and drove to a shown object in an unknown room
+result: Found and drove to a shown target in an unknown room
 result_label: On a physical robot, running on its own computer. The video shows the run.
 dates: Fall 2025 (ECE/MAE 148 final project)
 team: Team of four, with Kaz Veitas, Jan-Yo (Mat) Hsu and Adriel Landeros
@@ -36,7 +36,7 @@ Finding a lost item means searching a place you have no map of, for an object no
 
 ## Result
 
-The robot explored a room it had no map for, recognized the box it had been shown and drove to it.
+The robot explored a room it had no map for, recognized the target it had been shown and drove to it. In this demo, the target was a teammate.
 
 ## What failed and how we fixed it
 

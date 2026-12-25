@@ -11,7 +11,7 @@ result: Found a silent bug that had invalidated earlier camera tests
 result_label: The simulator was overwriting its own camera settings.
 dates: "2026"
 team: Triton Robotics, UC San Diego's RoboMaster team
-role: Autonomy team member, working on estimation, simulation and evaluation
+role: Autonomy engineer, working on estimation, simulation and evaluation
 tools: [ROS 2, C++, Python, Kalman filter, TensorRT, NVIDIA Jetson, tf2, systemd]
 media: /assets/img/projects/triton_bias_noise.svg
 media_alt: Two scatter plots of made-up points. One is a tight cluster away from the center, labeled mostly bias. The other is spread around the center, labeled mostly noise.

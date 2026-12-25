@@ -28,13 +28,12 @@ nav_order: 2
   <div class="pf-entry-head">
     <div>
       <h3>PIER Lab, UC San Diego</h3>
-      <div class="pf-entry-sub">Researcher</div>
+      <div class="pf-entry-sub">Student Researcher</div>
     </div>
-    <span class="pf-date">Fall 2026 – present</span>
+    <span class="pf-date">Nov 2026 – present</span>
   </div>
   <ul>
     <li>Build localization for a home humanoid robot, so it can find itself on a saved lidar map and say when it isn't sure.</li>
-    <li>Turn photos of a real room into a simulated copy the robot can practice in.</li>
   </ul>
   {% if urls contains "/projects/humanoid-localization-real-to-sim/" %}<p><a href="{{ '/projects/humanoid-localization-real-to-sim/' | relative_url }}">About this project</a></p>{% endif %}
 </div>
@@ -43,9 +42,9 @@ nav_order: 2
   <div class="pf-entry-head">
     <div>
       <h3>ARC Lab, UC San Diego</h3>
-      <div class="pf-entry-sub">Researcher</div>
+      <div class="pf-entry-sub">Student Researcher</div>
     </div>
-    <span class="pf-date">Spring – Fall 2026</span>
+    <span class="pf-date">May – Sep 2026</span>
   </div>
   <ul>
     <li>Moved a learned lower-body controller for the Unitree G1 humanoid from its training simulator to MuJoCo and onto the robot.</li>
@@ -59,9 +58,9 @@ nav_order: 2
   <div class="pf-entry-head">
     <div>
       <h3>Triton Robotics, UC San Diego</h3>
-      <div class="pf-entry-sub">Autonomy team member</div>
+      <div class="pf-entry-sub">Autonomy Engineer</div>
     </div>
-    <span class="pf-date">2026</span>
+    <span class="pf-date">Present</span>
   </div>
   <ul>
     <li>Found and fixed a simulator bug that had invalidated the team's earlier camera tests.</li>
